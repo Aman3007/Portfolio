@@ -1,0 +1,120 @@
+export const PORTFOLIO_DATA = {
+  name: "Aman Singh Chauhan",
+  role: "Full Stack MERN Developer",
+  summary: "Passionate Full Stack Developer specializing in the MERN stack, with a focus on building scalable web applications and solving complex problems with efficient code.",
+  email: "amanchauhan30072002@gmail.com",
+  phone: "+91 8860725996",
+  github: "https://github.com/Aman3007",
+  linkedin: "https://www.linkedin.com/in/aman-chauhan-06896924b/",
+  resumeUrl: "/resume.pdf",
+  stats: [
+    { label: "Years of Experience", value: "1+" },
+    { label: "Projects Built", value: "10+" },
+    { label: "Users Served", value: "50+" },
+    { label: "Certifications", value: "3" },
+  ],
+  skills: [
+    {
+      category: "Core Competencies",
+      items: ["Full Stack Development (MERN)", "Data Structures & Algorithms", "Problem Solving"],
+    },
+    {
+      category: "Languages",
+      items: ["Java", "C++", "Python", "JavaScript", "TypeScript"],
+    },
+    {
+      category: "Frontend",
+      items: ["React.js", "Next.js", "React Native CLI", "Redux Toolkit", "React Query", "Tailwind CSS", "Bootstrap", "HTML5", "CSS", "jQuery"],
+    },
+    {
+      category: "Backend & Databases",
+      items: ["Node.js", "Express.js", "MongoDB", "MySQL", "JWT", "REST APIs", "Socket.IO", "Supabase", "Firebase"],
+    },
+    {
+      category: "Tools & Platforms",
+      items: ["Git/GitHub", "Docker", "Shopify", "Vite", "Cloudinary", "Vercel", "Render", "Replit", "AWS (EC2, S3, Amplify)"],
+    },
+  ],
+  experience: [
+    {
+      role: "Full Stack Developer Intern",
+      company: "Traincape Tech",
+      duration: "Nov 2025 – May 2026",
+      achievements: [
+        "Contributed to UI development, debugging, and feature implementation for multiple MERN stack web applications",
+        "Pryvo (Dating App): Engineered swipe-based matchmaking, real-time chat, streak tracking, and virtual gifting — increased user interaction by ~40%",
+        "Integrated secure RESTful APIs for authentication and messaging with Firebase push notifications and OAuth",
+        "Optimized real-time communication to achieve sub-300ms latency",
+        "Designed a gradient UI system that reduced bounce rates by ~20%",
+        "Operated within an Agile Git-based workflow",
+      ],
+    },
+  ],
+  projects: [
+    {
+      title: "ElectroMart",
+      description: "Used Electronics Marketplace built with MERN, Socket.IO, and Redux",
+      highlights: [
+        "Role-based JWT auth",
+        "Nodemailer contact system",
+        "~40% query performance improvement via MongoDB indexing",
+        "~30% fewer API calls via debounced search & lazy loading",
+      ],
+      live: "https://electro-mart-front.onrender.com/",
+      github: "https://github.com/Aman3007/Electro-Mart",
+      tech: ["MERN", "Socket.IO", "Redux", "JWT", "Nodemailer"],
+    },
+    {
+      title: "SlotSwapper",
+      description: "P2P Calendar Slot Swapping App — MERN-based with JWT auth, used by 50+ users",
+      highlights: [
+        "Full listing workflow",
+        "Automatic slot ownership transfer",
+      ],
+      live: "https://slotswapper-frontend-4zls.onrender.com/",
+      github: "https://github.com/Aman3007/slotswapper",
+      tech: ["MERN", "JWT", "REST API"],
+    },
+    {
+      title: "AI Voice Notes App",
+      description: "MERN app with Groq Whisper AI for real-time transcription",
+      highlights: [
+        "60% faster note creation",
+        "95%+ transcription accuracy",
+        "70% storage reduction via auto file cleanup",
+      ],
+      live: "https://voice-to-text-notesapp-front.onrender.com/",
+      github: "https://github.com/Aman3007/VOICE_TO_TEXT_NOTESAPP",
+      tech: ["MERN", "Groq Whisper AI", "Real-time"],
+    },
+    {
+      title: "E-Mart",
+      description: "Full-stack grocery shopping platform with browsing, filtering, cart, and order management",
+      highlights: ["Browsing", "Filtering", "Cart", "Order management"],
+      live: "https://e-mart-snowy.vercel.app/",
+      github: "https://github.com/Aman3007/E-MartProject",
+      tech: ["Next.js", "React.js", "Node.js", "Express.js", "MongoDB", "Shadcn/UI"],
+      timeline: "December 2025",
+    },
+    {
+      title: "Whisper App",
+      description: "MERN stack secure anonymous secret-sharing platform",
+      highlights: ["Secure", "Anonymous", "Secret-sharing"],
+      live: "https://my-whisper-app.onrender.com/",
+      github: "https://github.com/Aman3007/FULL-STACK",
+      tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "Axios"],
+      timeline: "May 2025",
+    },
+  ],
+  education: {
+    degree: "B.Tech in Mechanical Engineering",
+    institution: "Delhi Technological University",
+    duration: "2021–2025",
+    gpa: "8.0/10.0",
+  },
+  certifications: [
+    "MERN Stack Development Certification — TuteDude (July 2025)",
+    "Full Stack Developer Intern Certification — Traincape",
+    "Letter of Recommendation — Traincape (Outstanding Performance)",
+  ],
+};
