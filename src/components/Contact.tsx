@@ -91,9 +91,9 @@ export const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="flex flex-col items-center md:items-start gap-2">
             <div className="text-xl font-mono font-bold tracking-tighter">
-              <span className="text-primary">&lt;</span>
+             
               <span className="text-gradient">Aman</span>
-              <span className="text-primary"> /&gt;</span>
+              
             </div>
             <p className="text-sm text-muted-foreground text-center md:text-left">
               Designed & Built by Aman Singh Chauhan
