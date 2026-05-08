@@ -46,9 +46,9 @@ export const Navbar = () => {
             animate={{ opacity: 1, x: 0 }}
             className="text-2xl font-mono font-bold tracking-tighter"
           >
-            <span className="text-primary">&lt;</span>
-            <span className="text-gradient">Aman</span>
-            <span className="text-primary"> /&gt;</span>
+            
+            <span className="text-gradient">Aman Singh Chauhan</span>
+         
           </motion.div>
         </Link>
 
